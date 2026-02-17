@@ -1,0 +1,82 @@
+/* General Body */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  scroll-behavior: smooth; /* Smooth scrolling applied for anchor links */
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+/* Blurry Hero Background */
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('images/jashey-bg.jpeg') center/cover no-repeat;
+  filter: blur(6px);
+  z-index: 0;
+}
+
+/* Hero Content */
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content h2,
+.hero-content p,
+.hero-content button {
+  color: white;
+}
+
+/* Cards Hover Effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Responsive Hero */
+@media (max-width: 768px) {
+  .hero {
+    height: 350px;
+  }
+  .hero-content h2 {
+    font-size: 1.8rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
+
+/* Active nav link styling */
+nav a.active-link {
+  border-bottom: 2px solid #ffffff;
+  padding-bottom: 2px;
+  transition: border-color 0.3s ease;
+}
+
+.btn.btn-danger:hover {
+  transform: translateY(-3px) scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+/* Responsive adjustments for the Visit button */
+.visit-branches-btn {
+  white-space: nowrap; /* prevents breaking into multiple lines */
+}
+
+@media (max-width: 768px) {
+  .visit-branches-btn {
+    font-size: 1rem; /* smaller text for smaller screens */
+    padding: 10px 20px; /* reduce padding */
+  }
+}

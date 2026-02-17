@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jashey's Bread & Pastries Inc.</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS for scroll animations -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="bg-danger sticky-top shadow">
+    <div class="container d-flex justify-content-between align-items-center py-3">
+      <div class="d-flex align-items-center">
+        <img src="images/jashey-logo.jpg" alt="Jashey's Logo" class="rounded-circle me-3" width="50" height="50">
+        <h1 class="h5 text-white mb-0">Jashey's Bread & Pastries Inc.</h1>
+      </div>
+      <nav>
+        <!-- Smooth scroll navigation implemented -->
+        <a href="#hero" class="text-white text-decoration-none fw-semibold me-3">Home</a>
+        <a href="#products" class="text-white text-decoration-none fw-semibold me-3">Products</a>
+        <a href="#branch" class="text-white text-decoration-none fw-semibold me-3">Branches</a>
+        <a href="#about" class="text-white text-decoration-none fw-semibold me-3">About</a>
+        <a href="#contact" class="text-white text-decoration-none fw-semibold">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero position-relative text-center text-white">
+    <div class="hero-bg position-absolute w-100 h-100"></div>
+    <div class="hero-content position-relative d-flex flex-column justify-content-center align-items-center h-100" data-aos="fade-up">
+      <h2 class="display-4 fw-bold">Fresh Bread & Delicious Pastries</h2>
+      <p class="lead">Daily fresh baked with love.</p>
+
+      <!-- "Visit Now!" button scrolls smoothly to branches -->
+      <a href="#branch"
+        class="btn btn-danger btn-lg visit-branches-btn"
+        data-aos="zoom-in"
+        data-aos-duration="1000"
+        data-aos-easing="ease-out-back">
+        Visit Our Nearby Branches Now!
+      </a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="container py-5">
+    <h2 class="text-center mb-5" data-aos="fade-up">Our Products</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card text-center h-100 shadow-sm">
+          <img src="images/jashey-logo.jpg" class="card-img-top" alt="Fresh Bread" loading="lazy">
+          <div class="card-body">
+            <h3 class="card-title">Fresh Bread</h3>
+            <p class="card-text">Soft and warm daily baked bread.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="card text-center h-100 shadow-sm">
+          <img src="images/jashey-logo.jpg" class="card-img-top" alt="Croissants" loading="lazy">
+          <div class="card-body">
+            <h3 class="card-title">Croissants</h3>
+            <p class="card-text">Buttery and flaky pastries.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card text-center h-100 shadow-sm">
+          <img src="images/jashey-logo.jpg" class="card-img-top" alt="Cakes" loading="lazy">
+          <div class="card-body">
+            <h3 class="card-title">Cakes</h3>
+            <p class="card-text">Perfect for birthdays & events.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Branch Section -->
+<section id="branch" class="container py-5">
+  <h2 class="text-center mb-5" data-aos="fade-up">Our Branches</h2>
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-4" data-aos="fade-up">
+      <div class="card text-center h-100 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">Branch 1</h3>
+          <p>📍 Gamaon District, Mgy, Bislig City</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+      <div class="card text-center h-100 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">Branch 2</h3>
+          <p>📍 R.B. Castillo St, Mgy, Bislig City</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+      <div class="card text-center h-100 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">Other Branches</h3>
+          <p>📍 Diatagon, 📍 Lianga, 📍Tandag, 📍Tina, 📍Poblacion, 📍Lingig, 📍Gamut, 📍Hinatuan</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="map-container mt-4" data-aos="fade-up">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!4v1771322571609!6m8!1m7!1s_m-r9OsKoB2u9bRYbvHD2w!2m2!1d8.184590790172043!2d126.3487674009989!3f323.8480402631306!4f3.534377747501537!5f0.7820865974627469"
+      width="100%"
+      height="650"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+  <!-- About Section -->
+  <section id="about" class="container py-5">
+    <h2 class="text-center mb-4" data-aos="fade-up">About Us</h2>
+    <p class="text-center" data-aos="fade-up" data-aos-delay="100">
+      We are a family-owned bakery dedicated to quality and tradition.
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container py-5">
+    <h2 class="text-center mb-4" data-aos="fade-up">Contact Us</h2>
+    <p class="text-center" data-aos="fade-up" data-aos-delay="100">📍 Bislig City</p>
+    <!--<p class="text-center" data-aos="fade-up" data-aos-delay="150">📞 +123 456 789</p>-->
+    <p class="text-center" data-aos="fade-up" data-aos-delay="200">📧 jasheysbreadhouse@gmail.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-danger text-white py-3 text-center">
+    <p class="mb-0">© 2026 Jashey's Bread & Pastries Inc.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+  <script>
+    AOS.init({ duration: 1000 });
+  </script>
+  <!-- Back to Top Button -->
+</body>
+</html>
